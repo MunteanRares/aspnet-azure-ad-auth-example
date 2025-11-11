@@ -1,0 +1,6 @@
+@aspnet_azure_ad_auth_example_HostAddress = http://localhost:5053
+
+GET {{aspnet_azure_ad_auth_example_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
